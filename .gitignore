@@ -1,0 +1,4 @@
+still-*.png
+frames/
+*.wav
+__pycache__/
